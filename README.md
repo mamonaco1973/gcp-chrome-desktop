@@ -115,8 +115,11 @@ Run `./destroy.sh` when you finish.
    **GCP - Windows 2025** are listed as online.
 2. **Xubuntu:** enter the PIN. CRD starts an Xfce session as crduser; there is
    no second login.
-3. **Windows:** enter the PIN, then sign in as `crduser`. CRD runs in curtain
-   mode (below), so the desktop resizes to your browser window.
+3. **Windows:** enter the PIN, then pick **Chrome Remote Desktop user** at the
+   bottom left of the sign-in screen and type crduser's password. Windows
+   pre-selects a different account: the one `gcloud compute ssh` created, named
+   after your local user, when the scripts connected. CRD runs in curtain mode
+   (below), so the desktop resizes to your browser window.
 
 Ordinary clients still work through an IAP tunnel:
 
