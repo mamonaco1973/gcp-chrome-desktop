@@ -92,6 +92,22 @@ Paste the whole command or just the `4/0A...` code; the script extracts the
 code. If it has expired, the script asks for a fresh one. Use
 `./register-crd.sh linux` or `./register-crd.sh windows` for one host.
 
+## Build time and cost
+
+`./apply.sh` takes about 16 minutes, about 8 of them building the Xubuntu
+image.
+
+While it is up the lab costs about **$0.25 an hour** in `us-central1`:
+
+| Item | Per hour |
+|---|---|
+| Two `e2-standard-2` VMs | $0.134 |
+| Windows Server license (2 vCPUs) | $0.092 |
+| Disks (32 GB + 50 GB, balanced) | $0.011 |
+| Two public IP addresses | $0.010 |
+
+Run `./destroy.sh` when you finish.
+
 ## Connect
 
 1. Open [remotedesktop.google.com/access](https://remotedesktop.google.com/access),
